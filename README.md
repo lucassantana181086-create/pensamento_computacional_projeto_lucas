@@ -1,0 +1,2 @@
+# pensamento_computacional_projeto_lucas
+açaiteria
